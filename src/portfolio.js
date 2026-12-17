@@ -81,6 +81,7 @@ const blogSection = {
   display: true, // Set false to hide this section, defaults to true
   // Blog slugs: metadata is loaded from markdown frontmatter in /public/content/blog/<slug>.md
   blogSlugs: [
+    "ppel-global-south-2026",
     "aife-2026-singapore",
     "learn-with-ai-study-2026",
     "youth-voices-showcase-recap-2026",

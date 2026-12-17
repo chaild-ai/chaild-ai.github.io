@@ -186,6 +186,18 @@ export const publications = [
   // Presentations & talks
   {
     type: "talk",
+    date: "2026-12",
+    authors: "Leslye Denisse Dias Duran",
+    title: "[How] Can AI Support Children's Agency in Learning Spaces?",
+    venue:
+      "2nd Annual PPEL in the Global South Conference, Universidad de los Andes, Bogotá, Colombia, 11 December 2026",
+    links: [
+      { label: "Event page", url: "https://www.ppelintheglobalsouth.com/" }
+    ],
+    post: "ppel-global-south-2026"
+  },
+  {
+    type: "talk",
     date: "2026-11",
     authors: "Kaśka Porayska-Pomsta",
     title:
