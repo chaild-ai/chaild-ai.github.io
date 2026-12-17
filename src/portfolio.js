@@ -83,6 +83,7 @@ const blogSection = {
   blogSlugs: [
     "ppel-global-south-2026",
     "aife-2026-singapore",
+    "salzburg-workshop-2026",
     "learn-with-ai-study-2026",
     "youth-voices-showcase-recap-2026",
     "ucl-evaluation-team-2026",

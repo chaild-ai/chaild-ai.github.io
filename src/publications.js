@@ -4,7 +4,8 @@
  * This is the single place to edit the Publications page. Each entry:
  *   type    - "paper" | "talk" | "workshop" | "policy" (controls the section).
  *             "workshop" covers sessions we ran and the reports they produced;
- *             a paper presented at someone else's workshop is a "paper".
+ *             a paper presented at someone else's workshop is a "paper",
+ *             unless it is a draft to be submitted elsewhere, which is a "talk".
  *   date    - "YYYY-MM", or bare "YYYY" when the month is unknown. Sections
  *             list newest first, then by title, so a new entry can go
  *             anywhere in this array. Only the year is displayed.
@@ -184,6 +185,22 @@ export const publications = [
   },
 
   // Presentations & talks
+  {
+    type: "talk",
+    date: "2026-10",
+    authors: "Leslye Denisse Dias Duran and Carina Prunkl",
+    title:
+      "Crutch or Scaffold? Children's Epistemic Agency and Generative AI",
+    venue:
+      "Workshop on AI Ethics for Children and Adolescents, University of Salzburg, Austria, 22 October 2026",
+    links: [
+      {
+        label: "Event page",
+        url: "https://www.plus.ac.at/centre-for-ethics-and-poverty-research/workshop-ai-ethics-for-children-and-adolescents/?lang=en"
+      }
+    ],
+    post: "salzburg-workshop-2026"
+  },
   {
     type: "talk",
     date: "2026-12",
