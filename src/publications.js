@@ -23,6 +23,39 @@ export const publications = [
   // Papers and accepted work
   {
     type: "paper",
+    date: "2026-11",
+    authors:
+      "Zaki Pauzi, Leslye Denisse Dias Duran, Jun Zhao, Carina Prunkl, and Manolis Mavrikis",
+    title: "Measuring to Assess Student Agency in AI-mediated Learning Systems",
+    venue:
+      "AI for Education Conference 2026 (AIFE 2026), National Institute of Education, Singapore, 17 November 2026",
+    links: [
+      {
+        label: "Abstract",
+        url: "https://easychair.org/smart-program/AIFE2026Singapore/2026-11-17.html#talk:331959"
+      }
+    ],
+    post: "aife-2026-singapore"
+  },
+  {
+    type: "paper",
+    date: "2026-11",
+    authors:
+      "Zaki Pauzi, Leslye Denisse Dias Duran, Jun Zhao, Carina Prunkl, and Manolis Mavrikis",
+    title:
+      "Illusions of Control? Sensed and Enacted Student Agency in AI-mediated Learning",
+    venue:
+      "AI for Education Conference 2026 (AIFE 2026), National Institute of Education, Singapore, 17 November 2026",
+    links: [
+      {
+        label: "Abstract",
+        url: "https://easychair.org/smart-program/AIFE2026Singapore/2026-11-17.html#talk:331960"
+      }
+    ],
+    post: "aife-2026-singapore"
+  },
+  {
+    type: "paper",
     date: "2026-06",
     authors:
       "Isobel Voysey, Vidminas Vizgirda, Sarah Turner, Leslye Denisse Dias Duran, Zaki Pauzi, Manolis Mavrikis, Carina Prunkl, and Jun Zhao",
@@ -153,6 +186,22 @@ export const publications = [
   // Presentations & talks
   {
     type: "talk",
+    date: "2026-11",
+    authors: "Kaśka Porayska-Pomsta",
+    title:
+      "Did I Say What You Wanted to Hear, and Did You Learn? The Art and Craft of Learning with AI",
+    venue:
+      "Keynote, AI for Education Conference 2026 (AIFE 2026), National Institute of Education, Singapore, 16 November 2026",
+    links: [
+      {
+        label: "Event page",
+        url: "https://easychair.org/smart-program/AIFE2026Singapore/2026-11-16.html#session:112552"
+      }
+    ],
+    post: "aife-2026-singapore"
+  },
+  {
+    type: "talk",
     date: "2025-09",
     authors: "Manolis Mavrikis and Jun Zhao",
     title:
@@ -256,6 +305,26 @@ export const publications = [
   },
 
   // Workshops we ran, and the reports that came out of them
+  {
+    type: "workshop",
+    date: "2026-11",
+    authors: "Kaśka Porayska-Pomsta",
+    title:
+      "Unpacking the Ethics of AI in Education using AI development pipeline",
+    venue:
+      "Pre-conference workshop, AI for Education Conference 2026 (AIFE 2026), National Institute of Education, Singapore, 16 November 2026",
+    links: [
+      {
+        label: "Event page",
+        url: "https://aife2026singapore.org/pre-conference-workshops/"
+      },
+      {
+        label: "Slides",
+        url: "/static/media/CHAILD-AIFE-2026-workshop-slides.pdf"
+      }
+    ],
+    post: "aife-2026-singapore"
+  },
   {
     type: "workshop",
     date: "2026-04",

@@ -76,6 +76,13 @@ News posts are markdown files served from `public/content/blog/`.
 
 3. Add the slug to the `blogSlugs` array in `src/portfolio.js`. Posts are sorted by `date` automatically (newest first) on both the homepage and the `/blog` list, so the array order doesn't matter — just add the slug anywhere.
 4. Put any images in `public/content/blog/images/` (reference them as `/content/blog/images/<name>`) and PDFs or other documents in `public/static/media/` (reference them as `/static/media/<name>`). Use descriptive filenames, e.g. `CHAILD-white-paper-2026.pdf`.
+
+   To show images smaller and side by side, end each image URL with `#row` and put the images on consecutive lines, with no blank line between them:
+
+   ```markdown
+   ![First image](/content/blog/images/first.jpg#row)
+   ![Second image](/content/blog/images/second.jpg#row)
+   ```
 5. Preview locally with `npm start`, then commit and deploy (below).
 
 Other site content (homepage sections, team members, social links, footer grant info, etc.) is configured in `src/portfolio.js`. The footer's partner/funder logos are defined in `src/components/footer/Footer.js`, with image assets in `src/assets/images/logos/` — each partner has a light-theme and a dark-theme logo variant so the strip stays legible in both themes.

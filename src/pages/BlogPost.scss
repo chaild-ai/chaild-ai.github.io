@@ -190,6 +190,22 @@
   margin: 1.5rem auto;
 }
 
+/* Opt-in image row: end each image URL with #row and keep the images on
+   consecutive lines, so they share one paragraph. Browsers without :has()
+   fall back to stacking them. */
+.blog-markdown p:has(> img[src$="#row"]) {
+  display: flex;
+  gap: 1rem;
+  max-width: 40rem;
+  margin: 1.5rem auto;
+
+  img {
+    flex: 1 1 0;
+    min-width: 0;
+    margin: 0;
+  }
+}
+
 .dark-mode .blog-markdown {
   color: $subTitleDark;
 
