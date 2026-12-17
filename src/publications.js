@@ -287,7 +287,14 @@ export const publications = [
     authors: "Leslye Denisse Dias Duran",
     title: "Children's Agency and AI",
     venue:
-      "UKRI AI Centre for Doctoral Training in Safe Artificial Intelligence Systems (SAINTS), University of York, held in Scarborough, 30 June – 1 July 2026"
+      "UKRI AI Centre for Doctoral Training in Safe Artificial Intelligence Systems (SAINTS), University of York, held in Scarborough, 30 June – 1 July 2026",
+    links: [
+      {
+        label: "Event page",
+        url: "https://www.saints-cdt.ai/news/scarborough-retreat-2026/"
+      }
+    ],
+    post: "saints-cdt-2026"
   },
   {
     type: "talk",
