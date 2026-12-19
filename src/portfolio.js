@@ -89,6 +89,7 @@ const blogSection = {
     "ucl-evaluation-team-2026",
     "youth-voices-showcase-2026",
     "cas-ai-webinar-2026",
+    "hhai-friction-2026",
     "round-table-2026",
     "saints-cdt-2026",
     "chaild-at-idc-2026",

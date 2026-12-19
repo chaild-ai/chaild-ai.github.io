@@ -103,16 +103,14 @@ export const publications = [
   {
     type: "paper",
     date: "2026-07",
-    authors: "Leslye Denisse Dias Duran and Isobel Voysey",
+    authors: "Leslye Denisse Dias Duran, Isobel Voysey, and Jun Zhao",
     title: "Friction as Support for Children's Agency",
     venue:
-      "Third Frictional Design in Hybrid Human-AI Systems workshop at the Fifth International Conference on Hybrid Human–Artificial Intelligence (HHAI 2026), Brussels, Belgium, 7 July 2026",
+      "Proceedings of the Workshops at the Fifth International Conference on Hybrid Human-Artificial Intelligence (HHAI-WS 2026), CEUR Workshop Proceedings Vol. 4363, 32–39",
     links: [
-      {
-        label: "Event page",
-        url: "https://sites.google.com/view/frictional-ai/home"
-      }
-    ]
+      { label: "Paper", url: "https://ceur-ws.org/Vol-4363/FRICpaper4.pdf" }
+    ],
+    post: "hhai-friction-2026"
   },
   {
     type: "paper",
@@ -185,6 +183,21 @@ export const publications = [
   },
 
   // Presentations & talks
+  {
+    type: "talk",
+    date: "2026-07",
+    authors: "Leslye Denisse Dias Duran and Isobel Voysey",
+    title: "Friction as Support for Children's Agency",
+    venue:
+      "Third Frictional Design in Hybrid Human-AI Systems workshop at the Fifth International Conference on Hybrid Human-Artificial Intelligence (HHAI 2026), Brussels, Belgium, 7 July 2026",
+    links: [
+      {
+        label: "Event page",
+        url: "https://sites.google.com/view/frictional-ai/home"
+      }
+    ],
+    post: "hhai-friction-2026"
+  },
   {
     type: "talk",
     date: "2026-10",
